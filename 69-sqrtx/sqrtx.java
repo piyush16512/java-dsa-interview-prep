@@ -1,6 +1,6 @@
 class Solution {
     public int mySqrt(int x) {
-
+        //used two pointers approach to solve this problem statement
         if(x<=1)
             return x;
 
