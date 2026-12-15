@@ -8,13 +8,10 @@ class Solution {
                 }
 
                 else if(nums[i] + nums[j] == target){
-                   // arr = new int[]{i, j};
-                    //break;
-                    return new int[] {i, j};
+                    arr = new int[]{i, j};
+                    break;
                 }
             }
-            
-        }// return arr; 
-        return new int[] {-1, -1};
+        } return arr; 
     }
 }
